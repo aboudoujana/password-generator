@@ -10,10 +10,6 @@ A cyberpunk-themed password generator with a dark red neon interface built with 
 - One-click copy to clipboard
 - Dark red neon theme with hover effects
 
-## 🚀 Download
-
-Download the latest version from [Releases](https://github.com/aboudoujana/password-generator/releases)
-
 ## 🛠️ Run from Source
 
 ```bash
